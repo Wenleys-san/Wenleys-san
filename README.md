@@ -1,16 +1,37 @@
-## Hi there 👋
+Приветствую! Меня зовут Тимофей, я студент Санкт-Петербургского политехнического университета Петра Великого (СПбПУ). Интересуюсь анализом ВПО, архитектурой операционных систем, сетевыми технологиями и базовыми концепциями информационной безопасности.
 
-<!--
-**Wenleys-san/Wenleys-san** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+> **О репозиториях в профиле:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Проекты с префиксом `lab-*` — это практические, курсовые и лабораторные работы, выполненные в процессе обучения в университете. Код носит учебный характер и демонстрирует освоение тем в рамках обучения. Не претендует на какой-либо конкурентный уровень качества.
+
+> Документация (`README.md`) в репозиториях первично сформирована с помощью ИИ-агента на базе университетских отчетов и исходного кода для структурирования архива и будет точечно проверяться и дополняться вручную.
+
+---
+
+### С чем работал в рамках учебных задач:
+* **Языки программирования:** C, C++, Python, x86/x64 Ассемблер.
+* **Инструменты разработки:** Git, CMake, Visual Studio / MSVC, GCC, Clang.
+
+---
+
+### Основные учебные проекты:
+
+* **[lab-winapi-hook-monitor](https://github.com/<твой_ник>/lab-winapi-hook-monitor)**  
+  Пример реализации инъекции DLL через `CreateRemoteThread` и inline-перехвата функций WinAPI (JMP-патчинг) с обменом через Named Pipes.
+
+* **[lab-dynamorio-coverage-fuzzer](https://github.com/<твой_ник>/lab-dynamorio-coverage-fuzzer)**  
+  Прототип мутационного фаззера форматов файлов с отслеживанием базовых блоков через DynamoRIO (`drcov`) и сбором логов отладчика CDB.
+
+* **[lab-winsec-lsa-manager](https://github.com/<твой_ник>/lab-winsec-lsa-manager)**  
+  Консольная утилита для перечисления учетных записей, групп, SID и управления LSA-привилегиями с динамической подгрузкой API.
+
+* **[lab-cuda-aes-accelerator](https://github.com/<твой_ник>/lab-cuda-aes-accelerator)**  
+  Реализация алгоритма AES-128 в режиме CTR и замер ускорения вычислений на GPU (NVIDIA CUDA) по сравнению с CPU.
+
+* **[lab-minimal-os-kernel](https://github.com/<твой_ник>/lab-minimal-os-kernel)**  
+  Учебный загрузчик реального режима x86 и прототип 32-битного ядра ОС (C++/ASM, работа с GDT, IDT, PIC и видеобуфером).
+
+* **[lab-ast-llm-polymutator](https://github.com/<твой_ник>/lab-ast-llm-polymutator)**  
+  Экспериментальный скрипт модификации C++ функций на основе разбора AST-дерева (`libclang`) и генерации вариантов через LLM API.
