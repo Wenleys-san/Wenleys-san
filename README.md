@@ -18,20 +18,20 @@
 
 ### Основные учебные проекты:
 
-* **[lab-winapi-hook-monitor](https://github.com/<твой_ник>/lab-winapi-hook-monitor)**  
+* **[lab-winapi-hook-monitor](https://github.com/wenleys-san/lab-winapi-hook-monitor)**  
   Пример реализации инъекции DLL через `CreateRemoteThread` и inline-перехвата функций WinAPI (JMP-патчинг) с обменом через Named Pipes.
 
-* **[lab-dynamorio-coverage-fuzzer](https://github.com/<твой_ник>/lab-dynamorio-coverage-fuzzer)**  
+* **[lab-dynamorio-coverage-fuzzer](https://github.com/wenleys-san/lab-dynamorio-coverage-fuzzer)**  
   Прототип мутационного фаззера форматов файлов с отслеживанием базовых блоков через DynamoRIO (`drcov`) и сбором логов отладчика CDB.
 
-* **[lab-winsec-lsa-manager](https://github.com/<твой_ник>/lab-winsec-lsa-manager)**  
+* **[lab-winsec-lsa-manager](https://github.com/wenleys-san/lab-winsec-lsa-manager)**  
   Консольная утилита для перечисления учетных записей, групп, SID и управления LSA-привилегиями с динамической подгрузкой API.
 
-* **[lab-cuda-aes-accelerator](https://github.com/<твой_ник>/lab-cuda-aes-accelerator)**  
+* **[lab-cuda-aes-accelerator](https://github.com/wenleys-san/lab-cuda-aes-accelerator)**  
   Реализация алгоритма AES-128 в режиме CTR и замер ускорения вычислений на GPU (NVIDIA CUDA) по сравнению с CPU.
 
-* **[lab-minimal-os-kernel](https://github.com/<твой_ник>/lab-minimal-os-kernel)**  
+* **[lab-minimal-os-kernel](https://github.com/wenleys-san/lab-minimal-os-kernel)**  
   Учебный загрузчик реального режима x86 и прототип 32-битного ядра ОС (C++/ASM, работа с GDT, IDT, PIC и видеобуфером).
 
-* **[lab-ast-llm-polymutator](https://github.com/<твой_ник>/lab-ast-llm-polymutator)**  
+* **[lab-ast-llm-polymutator](https://github.com/wenleys-san/lab-ast-llm-polymutator)**  
   Экспериментальный скрипт модификации C++ функций на основе разбора AST-дерева (`libclang`) и генерации вариантов через LLM API.
